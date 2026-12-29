@@ -1,0 +1,1 @@
+{ "name": "pippo-poppi-mx", "private": true, "type": "module", "scripts": { "test": "node tests/physicsTests.js && node tests/rideTests.js" } }
